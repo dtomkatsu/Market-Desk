@@ -4649,6 +4649,7 @@
 {"date":"2026-12-03","symbol":"GLD","source":"live","mom_12_1":-0.07225}
 {"date":"2026-12-03","symbol":"GOOG","source":"live","mom_12_1":-0.11716,"mom_rank":0.08333,"value_score":0.45175,"quality_score":0.71853}
 {"date":"2026-12-03","symbol":"HE","source":"live","mom_12_1":-0.24753,"mom_rank":0.04167,"value_score":0.97727,"quality_score":0.24692,"value_trap":true}
+{"date":"2026-12-03","symbol":"HLIT","source":"live","mom_12_1":0.05377,"mom_rank":0.28,"value_score":0.63304,"quality_score":0.456}
 {"date":"2026-12-03","symbol":"IOT","source":"live","mom_12_1":0.08241,"mom_rank":0.375,"value_score":0.18567,"quality_score":0.30718}
 {"date":"2026-12-03","symbol":"IWM","source":"live","mom_12_1":0.1528}
 {"date":"2026-12-03","symbol":"JETS","source":"live","mom_12_1":0.04451}

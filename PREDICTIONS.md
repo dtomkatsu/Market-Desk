@@ -22,7 +22,7 @@ Maintained automatically: `predictions_log.py` writes each day's claims to `hist
 | event size | 262 | median realized/typical 0.56; 75% beat ordinary | ~1.00; most |
 | regime persistence | 527 | 54% correct | >50% |
 
-*202 claims pending. Dates and sessions are approximations that grade against the registry, so this record understates rather than flatters.*
+*254 claims pending. Dates and sessions are approximations that grade against the registry, so this record understates rather than flatters.*
 <!-- prediction-registry:end -->
 
 ## Predictions that are genuinely defensible

@@ -17,12 +17,12 @@ Maintained automatically: `predictions_log.py` writes each day's claims to `hist
 
 | claim type | graded | result | claimed |
 |---|---|---|---|
-| range (80% bands) | 2767 | 80% inside | 80% |
-| book (80% bands) | 70 | 80% inside | 80% |
+| range (80% bands) | 2807 | 80% inside | 80% |
+| book (80% bands) | 71 | 79% inside | 80% |
 | event size | 280 | median realized/typical 0.64; 77% beat ordinary | ~1.00; most |
-| regime persistence | 593 | 56% correct | >50% |
+| regime persistence | 602 | 57% correct | >50% |
 
-*202 claims pending. Dates and sessions are approximations that grade against the registry, so this record understates rather than flatters.*
+*201 claims pending. Dates and sessions are approximations that grade against the registry, so this record understates rather than flatters.*
 <!-- prediction-registry:end -->
 
 ## Predictions that are genuinely defensible
